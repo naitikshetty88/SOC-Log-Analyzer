@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+*.pdf
+report.csv
+alerts.txt
+blacklist.txt
+critical_alerts.csv
+investigation_timeline.csv
+remediation_playbooks.txt
+ai_incident_summary.txt
+
+# Logs
+*.log
+!sample_logs/test_log_file.log
+
+# GeoIP databases
+*.mmdb
+
+# Secrets
+.env
+*.key
+*.pem

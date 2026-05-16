@@ -1,0 +1,11 @@
+# GeoIP
+
+Place an optional GeoLite2-City `.mmdb` database here for GeoIP map and impossible-travel enrichment.
+
+Example:
+
+```text
+geoip/GeoLite2-City.mmdb
+```
+
+Do not commit licensed or production GeoIP databases to GitHub.

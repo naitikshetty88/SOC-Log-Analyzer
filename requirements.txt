@@ -1,0 +1,5 @@
+customtkinter>=5.2.2
+matplotlib>=3.8.0
+pillow>=10.0.0
+geoip2>=4.8.0
+requests>=2.31.0
